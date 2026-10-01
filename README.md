@@ -2,6 +2,8 @@
 
 Solo submission for a 48-hour online Design Marathon (IIT Bhubaneswar). Team: **AVD Artifact** — Aditya Dhanawade.
 
+**Status: Finalist.** Selected as one of the top 17 teams from the online round, advancing to the 24-hour on-campus final at IIT Bhubaneswar (31 Oct – 1 Nov 2026).
+
 ## The brief
 
 Design a complete brand identity and multi-channel launch campaign for **Vanguard Audio**, a fictional premium audio hardware brand launching modular acoustic headphones and home audio systems. The brief called for retro-futuristic minimalism, precision acoustic engineering, and luxury industrial aesthetics, held together as one design system.
