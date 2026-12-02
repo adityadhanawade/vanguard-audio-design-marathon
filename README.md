@@ -2,7 +2,7 @@
 
 Solo submission for a 48-hour online Design Marathon (IIT Bhubaneswar). Team: **AVD Artifact** — Aditya Dhanawade.
 
-**Status: Finalist.** Selected as one of the top 17 teams from the online round, advancing to the 24-hour on-campus final at IIT Bhubaneswar (31 Oct – 1 Nov 2026).
+**Status: Finalist.** Selected as one of the top 17 teams from the online round for the on-campus final at IIT Bhubaneswar (TechZephyr 4.0). Awarded a [Certificate of Merit](https://www.techzephyr.org/verify/TZ4-DSM-D535060C).
 
 ## The brief
 
